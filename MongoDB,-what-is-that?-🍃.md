@@ -1,4 +1,4 @@
-## What is MongoDB ? 🍃
+## MongoDB, wtf is that? 🍃
 
 MongoDB is a document-oriented database. Its advantage is that you have the scalability and flexibility you want by choosing it as your database. This database has numerous drivers in a wide range of languages, greatly facilitating development on all platforms. As you can see, MongoSK uses [mongo-java-driver](https://github.com/mongodb/mongo-java-driver) in itself!
 
