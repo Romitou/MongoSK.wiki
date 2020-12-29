@@ -3,7 +3,7 @@ MongoDB is a document-oriented database. Its advantage is that you have the scal
 ### Ok cool, but how do I get started?
 You now have two options to start using MongoDB!
 
-➡️ **You have your own machine.** Cool! That means you can host your data yourself for free on your machine. For that, you just have to download and install the [MongoDB server](https://www.mongodb.com/try/download/community), and here we go!
+➡️ **You have your own machine.** Cool! That means you can host your data yourself for free on your machine. For that, you just have to download and install the [MongoDB Community Server](https://mongodb.com/try/download/community), and here we go!
 
 ➡️ **You wish to use a third party host.** No problem at all! This is only by personal experience and you are free to choose your host, but I personally recommend [MongoDB Atlas](https://cloud.mongodb.com/). Your cluster will be fully managed and you will have at your disposal a cluster management panel.
 
