@@ -1,5 +1,4 @@
 [Home](https://github.com/Romitou/MongoSK/wiki)
-
 [MongoDB, what is that? 🍃](https://github.com/Romitou/MongoSK/wiki/1.-MongoDB,-what-is-that%3F-%F0%9F%8D%83)
 
 ---
