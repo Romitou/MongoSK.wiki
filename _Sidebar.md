@@ -4,6 +4,7 @@
 
 ---
 #### MongoSK v1
+⛔️ This wiki is only usable for old MongoSK v1 users.
 
 [Manage servers 🔐](https://github.com/Romitou/MongoSK/wiki/2.-Manage-servers-%F0%9F%94%90)
 
