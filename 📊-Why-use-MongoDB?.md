@@ -17,3 +17,24 @@ Your documents will be presented in this form (in JSON):
   ]
 }
 ```
+These documents are stored in a collection. A collection groups together a multitude of documents, as if it were a list. Then, to better organize your Mongo server, your collections belong to databases. To summarize, databases contain a multitude of collections, which can themselves contain a mutlitude of documents. Here is an example of a MongoDB database organization:
+```
+Romitou's Mongo ⚙️
+ │
+ ├─► minecraft 📦
+ │   │
+ │   ├─► players 📂
+ │   │
+ │   ├─► homeLocations 📂
+ │   │
+ │   └─► chatLogs 📂
+ │
+ └─► website 📦
+     │
+     ├─► users 📂
+     │
+     ├─► transactions 📂
+     │
+     └─► shopItems 📂
+```
+⚙️ **Server**<br/>📦 **Database**<br/>📂 **Collection** 
