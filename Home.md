@@ -1,6 +1,5 @@
-## 🍃 Welcome to the MongoSK wiki!
-<img src="https://repository-images.githubusercontent.com/282729503/35ef4280-eb13-11ea-8235-7e918671da03" width="600" />
+<p align="center"><img width=600px src="https://upload.wikimedia.org/wikipedia/fr/thumb/4/45/MongoDB-Logo.svg/1200px-MongoDB-Logo.svg.png"></p>  
 
-Here you can learn more about how MongoSK works and how to use it. 😎
+<p align="center"><strong>🍃 Welcome to the MongoSK wiki!</strong></p>
 
-Go to the first page or to a page of your choice by selecting it from the drop-down menu.
+Welcome to the Skript addon wiki, MongoSK! Here you can learn a lot about the addon: how to use it, and some tips. First of all, you should know that I remain totally available to help you on the [GitHub discussion](https://github.com/Romitou/MongoSK/discussions), or on the [Discord server](https://discord.com/invite/6jeQkRcMkk) dedicated to MongoSK where I am even more active. Don't waste time, go directly to the information you need in the menu. Enjoy your reading!
