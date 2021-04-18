@@ -36,5 +36,6 @@ Romitou's Mongo ⚙️
      ├─► transactions 📂
      │
      └─► shopItems 📂
+
+⚙️ Server | 📦 Database | 📂 Collection
 ```
-⚙️ **Server**<br/>📦 **Database**<br/>📂 **Collection** 
