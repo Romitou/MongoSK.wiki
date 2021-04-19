@@ -43,3 +43,4 @@ Romitou's Mongo ⚙️
 ⚙️ Server | 📦 Database | 📂 Collection
 ```
 
+Once you know all this, you are ready to continue the wiki! If you still have questions, don't hesitate to ask for help (check the footer).
