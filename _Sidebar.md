@@ -2,6 +2,8 @@
 
 [🍃 What is MongoDB?](https://github.com/Romitou/MongoSK/wiki/%F0%9F%8D%83-What-is-MongoDB%3F)
 
+[🚀 Get started!](https://github.com/Romitou/MongoSK/wiki/%F0%9F%9A%80-Get-started!)
+
 ---
 
 #### Do you need help? 🦸
