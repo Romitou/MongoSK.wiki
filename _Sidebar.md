@@ -1,6 +1,6 @@
 [🏠 Home](https://github.com/Romitou/MongoSK/wiki)
 
-[📊 Why use MongoDB?](https://github.com/Romitou/MongoSK/wiki/%F0%9F%93%8A-Why-use-MongoDB%3F)
+[🍃 What is MongoDB?](https://github.com/Romitou/MongoSK/wiki/%F0%9F%8D%83-What-is-MongoDB%3F)
 
 ---
 
