@@ -1,6 +1,6 @@
 To start using a MongoDB database, you have two hosting options:
 
-⭐️ **You wish to use a third party host (recommanded).** No problem at all! This is only by personal experience and you are free to choose your host, but I personally recommend [MongoDB Atlas](https://cloud.mongodb.com/). Your cluster will be fully managed and you will have at your disposal a cluster management panel.
+⭐️ **[You wish to use a third party host (recommanded)](https://github.com/Romitou/MongoSK/wiki/%F0%9F%9A%80-Get-started!#%EF%B8%8F-mongo-atlas).** No problem at all! This is only by personal experience and you are free to choose your host, but I personally recommend [MongoDB Atlas](https://cloud.mongodb.com/). Your cluster will be fully managed and you will have at your disposal a cluster management panel.
 
 ◼️ **You have your own machine.** Cool! That means you can host your database yourself for free on your machine. For that, you just have to download and install the [MongoDB Community Server](https://docs.mongodb.com/manual/installation/), and here we go!
 
@@ -28,3 +28,6 @@ Choose your offer (we will choose the free one here), then give a name to your c
 
 Perfect. Your cluster is being deployed. Good job!
 ![](https://bild.romitou.fr/contents/NWa3s-Bm-l.png)
+
+## ◼️ Self-hosted
+
