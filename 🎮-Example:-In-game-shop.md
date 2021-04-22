@@ -10,3 +10,21 @@ This is how it works with Skript:
 on script load:
   set {mongosk::server} to mongo server with connection string "mongodb://127.0.0.1" # Replace with your own
 ```
+
+### 2. Select a database
+Before selecting a database, you must first have created it. In this example, we have created the `mc-server` database, and we will use it throughout the tutorial. To select your database, nothing could be easier:
+```applescript
+on script load:
+  set {mongosk::server} to mongo server with connection string "mongodb://127.0.0.1" # Replace with your own
+  set {mongosk::mcserver} to mongo database "mc-server" of {mongosk::server} # Replace with your own
+```
+
+### 3. Select a collection
+This is the last thing you should do. For more simplicity, you just have to add all your collections in variables at the start of your script, to access them more easily when you develop with MongoSK. For the example, we will make two collections: `shopItems`, `shopTransactions`.
+```applescript
+on script load:
+  set {mongosk::server} to mongo server with connection string "mongodb://127.0.0.1"
+  set {mongosk::database} to mongo database "mc-server" of {mongosk::server}
+  set {mongosk::shopItems} to mongo collection "shopItems" of {mongosk::database}
+  set {mongosk::shopTransactions} to mongo collection "shopTransactions" of {mongosk::database}
+```
