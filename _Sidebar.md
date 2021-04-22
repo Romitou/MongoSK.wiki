@@ -4,7 +4,7 @@
 
 [🚀 Get started!](https://github.com/Romitou/MongoSK/wiki/%F0%9F%9A%80-Get-started!)
 
-[🎮 Example: In game shop](https://github.com/Romitou/MongoSK/wiki/%F0%9F%8E%AE-Example:-In-game-shop)
+[🎮 Example: In-game shop](https://github.com/Romitou/MongoSK/wiki/%F0%9F%8E%AE-Example:-In-game-shop)
 
 ---
 
