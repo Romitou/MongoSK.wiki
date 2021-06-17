@@ -28,3 +28,5 @@ on script load:
   set {mongosk::shopItems} to mongo collection "shopItems" of {mongosk::database}
   set {mongosk::shopTransactions} to mongo collection "shopTransactions" of {mongosk::database}
 ```
+
+Work in progess... Check on Discord for help!
